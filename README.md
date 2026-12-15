@@ -1,5 +1,7 @@
 # Runic
 
+CA: 2MhTsYeUA7LNuon9AVBJGkWKd5PL2WLqegToADZupump
+
 ![Runic amber pickaxe logo](https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Runed%20Amber%20Stone%20Pickaxe-82WUot1i9soNCsBRSrl9PBKvuYmnPM.png)
 
 A command-line finder for currently open Bitcoin Runes mints. Runic reads Rune state from an `ord` server with Rune indexing enabled; it does not mine proof-of-work, create transactions, sign, or broadcast.
