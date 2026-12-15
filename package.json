@@ -1,0 +1,19 @@
+{
+  "name": "runic-rune-mint-finder",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A read-only command-line finder for currently open Bitcoin Runes mints using an ord node.",
+  "type": "module",
+  "bin": {
+    "runic": "./src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --check src/ord-client.js && node --check src/scanner.js"
+  },
+  "license": "MIT"
+}
